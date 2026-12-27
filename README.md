@@ -13,6 +13,6 @@ Turns "250 things to memorize, exam in 26 days" into "40 minutes a day", and sug
 ### [Lock Back In](https://github.com/rim0x/lock-back-in)
 A Chrome extension that makes you pause before opening a distracting site. It has a focus timer, and everything stays on your computer.
 
-### [DFA Minimizer](https://github.com/rim0x/dfa-minimizer) (in progress)
-A website that will minimize a finite automaton and show every step. Today it lets you enter a DFA and checks it for mistakes.
+### [DFA Minimizer](https://github.com/rim0x/dfa-minimizer)
+Minimizes a finite automaton and explains every step, with diagrams. Works in English, French and Arabic.
 **[Try it live](https://rim0x.github.io/dfa-minimizer/)**
