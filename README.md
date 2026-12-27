@@ -15,3 +15,4 @@ A Chrome extension that makes you pause before opening a distracting site. It ha
 
 ### [DFA Minimizer](https://github.com/rim0x/dfa-minimizer) (in progress)
 A website that will minimize a finite automaton and show every step. Today it lets you enter a DFA and checks it for mistakes.
+**[Try it live](https://rim0x.github.io/dfa-minimizer/)**
