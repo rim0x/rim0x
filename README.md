@@ -1,8 +1,12 @@
 # Hi, I'm Rime
 
-I'm a computer science student. I build small web tools that make studying easier, in plain HTML, CSS and JavaScript.
+I'm a computer science student. I like cybersecurity, networks and data, and I build tools in Python and JavaScript.
 
 ## Projects
+
+### [Traffic Analyzer](https://github.com/rim0x/traffic-analyzer)
+Reads a Wireshark capture, shows who talks to whom, and flags port scans, host sweeps and repeated logins. Python, SQL and pandas.
+**[See a sample report](https://rim0x.github.io/traffic-analyzer/)**
 
 ### [Study planner](https://github.com/rim0x/study-planner)
 Turns "250 things to memorize, exam in 26 days" into "40 minutes a day", and suggests a new plan when days are missed. Works in English, French and Arabic.
