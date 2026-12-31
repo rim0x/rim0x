@@ -5,7 +5,7 @@ I'm a computer science student. I like cybersecurity, networks and data, and I b
 ## Projects
 
 ### [Traffic Analyzer](https://github.com/rim0x/traffic-analyzer)
-Reads a Wireshark capture, shows who talks to whom, and flags port scans, host sweeps and repeated logins. Python, SQL and pandas.
+Reads a Wireshark capture, shows who talks to whom, and flags TCP and UDP port scans, host sweeps and repeated logins. Python, SQL and pandas.
 **[See a sample report](https://rim0x.github.io/traffic-analyzer/)**
 
 ### [Study planner](https://github.com/rim0x/study-planner)
